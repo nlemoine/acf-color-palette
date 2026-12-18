@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.1](https://github.com/nlemoine/acf-color-palette/compare/1.0.0...1.0.1) (2026-12-18)
+
+
+### Bug Fixes
+
+* **release:** publish the release once the ZIP is attached ([#8](https://github.com/nlemoine/acf-color-palette/issues/8)) ([5f7d9f8](https://github.com/nlemoine/acf-color-palette/commit/5f7d9f891ec5e91ff8629db6c72ea57dc4bfd124))
+* space the color indicator from the field label ([5d18e9b](https://github.com/nlemoine/acf-color-palette/commit/5d18e9b55c873f3f287e841cf6acf8786a3fe6df))
+
 ## [1.0.0](https://github.com/nlemoine/acf-color-palette/compare/0.1.0...1.0.0) (2026-11-04)
 
 
